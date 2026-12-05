@@ -1,0 +1,761 @@
+{
+  "name": "Open-source font collection (Chinese + Latin)",
+  "generated": "2026-12-05",
+  "families": 22,
+  "files": 37,
+  "total_bytes": 145548476,
+  "fonts": [
+    {
+      "id": "ma-shan-zheng",
+      "family": "Ma Shan Zheng",
+      "name_zh": "马善政毛笔楷书",
+      "script": "chinese",
+      "category": "display",
+      "style": "Brush regular script (楷书), single weight",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/chinese/display/ma-shan-zheng/OFL.txt",
+      "source": "https://github.com/googlefonts/mashanzheng",
+      "intended_use": "Headlines, names, cover titles with ancient / ink-brush character",
+      "note": "Heavy, wet brush kaishu — dignified and archaic without being hard to read.",
+      "used_by_hms": "HMS Brush",
+      "files": [
+        {
+          "path": "collection/chinese/display/ma-shan-zheng/MaShanZheng-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/MaShanZheng-Regular.ttf",
+          "bytes": 5857936,
+          "format": "TrueType",
+          "glyphs": 7017,
+          "axes": []
+        }
+      ]
+    },
+    {
+      "id": "zhi-mang-xing",
+      "family": "Zhi Mang Xing",
+      "name_zh": "志莽行书",
+      "script": "chinese",
+      "category": "display",
+      "style": "Running script (行书), single weight",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/chinese/display/zhi-mang-xing/OFL.txt",
+      "source": "https://github.com/googlefonts/zhimangxing",
+      "intended_use": "Large display only (≥18px): pull quotes, chapter openers, signatures",
+      "note": "Flowing xingshu with real calligraphic rhythm; sits small on the body, so size it up (~120%).",
+      "used_by_hms": "HMS Xing",
+      "files": [
+        {
+          "path": "collection/chinese/display/zhi-mang-xing/ZhiMangXing-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/zhimangxing/ZhiMangXing-Regular.ttf",
+          "bytes": 4063532,
+          "format": "TrueType",
+          "glyphs": 7017,
+          "axes": []
+        }
+      ]
+    },
+    {
+      "id": "liu-jian-mao-cao",
+      "family": "Liu Jian Mao Cao",
+      "name_zh": "刘建毛草",
+      "script": "chinese",
+      "category": "display",
+      "style": "Cursive grass script (草书), single weight",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/chinese/display/liu-jian-mao-cao/OFL.txt",
+      "source": "https://github.com/googlefonts/liujianmaocao",
+      "intended_use": "One- to four-character display accents, seals-of-mood, poster titles",
+      "note": "Expressive caoshu — gorgeous as a gesture, illegible as text; use like an illustration.",
+      "used_by_hms": null,
+      "files": [
+        {
+          "path": "collection/chinese/display/liu-jian-mao-cao/LiuJianMaoCao-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/liujianmaocao/LiuJianMaoCao-Regular.ttf",
+          "bytes": 4951804,
+          "format": "TrueType",
+          "glyphs": 7018,
+          "axes": []
+        }
+      ]
+    },
+    {
+      "id": "zcool-xiaowei",
+      "family": "ZCOOL XiaoWei",
+      "name_zh": "站酷小薇",
+      "script": "chinese",
+      "category": "display",
+      "style": "Song-style title face (宋风标题), single weight",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/chinese/display/zcool-xiaowei/OFL.txt",
+      "source": "https://github.com/googlefonts/zcool-xiaowei",
+      "intended_use": "Magazine headlines and section titles with a literary, Song-dynasty print feel",
+      "note": "A slender, high-contrast Song display cut — elegant and a little bookish.",
+      "used_by_hms": "HMS Xiaowei",
+      "files": [
+        {
+          "path": "collection/chinese/display/zcool-xiaowei/ZCOOLXiaoWei-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/zcoolxiaowei/ZCOOLXiaoWei-Regular.ttf",
+          "bytes": 6313808,
+          "format": "TrueType",
+          "glyphs": 7019,
+          "axes": []
+        }
+      ]
+    },
+    {
+      "id": "zcool-qingke-huangyou",
+      "family": "ZCOOL QingKe HuangYou",
+      "name_zh": "站酷庆科黄油体",
+      "script": "chinese",
+      "category": "display",
+      "style": "Geometric bold display sans, single weight",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/chinese/display/zcool-qingke-huangyou/OFL.txt",
+      "source": "https://github.com/googlefonts/zcool-qingke-huangyou",
+      "intended_use": "Posters, modern headlines, editorial kickers",
+      "note": "Squared-off, condensed and punchy — the contemporary counterweight to the brush faces.",
+      "used_by_hms": null,
+      "files": [
+        {
+          "path": "collection/chinese/display/zcool-qingke-huangyou/ZCOOLQingKeHuangYou-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/zcoolqingkehuangyou/ZCOOLQingKeHuangYou-Regular.ttf",
+          "bytes": 8328684,
+          "format": "TrueType",
+          "glyphs": 9433,
+          "axes": []
+        }
+      ]
+    },
+    {
+      "id": "lxgw-wenkai",
+      "family": "LXGW WenKai",
+      "name_zh": "霞鹜文楷",
+      "script": "chinese",
+      "category": "text",
+      "style": "Kai (楷体) text face, Regular + Medium (v1.530)",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/chinese/text/lxgw-wenkai/OFL.txt",
+      "source": "https://github.com/lxgw/LxgwWenKai",
+      "intended_use": "Long-form reading, essays, captions, notes; Medium for names and subheads",
+      "note": "A warm, legible kaishu built on Klee One — the friendliest Chinese body face in open source.",
+      "used_by_hms": "HMS Kai / HMS Kai Medium",
+      "files": [
+        {
+          "path": "collection/chinese/text/lxgw-wenkai/LXGWWenKai-Regular.ttf",
+          "url": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Regular.ttf",
+          "bytes": 25928940,
+          "format": "TrueType",
+          "glyphs": 47336,
+          "axes": []
+        },
+        {
+          "path": "collection/chinese/text/lxgw-wenkai/LXGWWenKai-Medium.ttf",
+          "url": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Medium.ttf",
+          "bytes": 25800076,
+          "format": "TrueType",
+          "glyphs": 47336,
+          "axes": []
+        }
+      ]
+    },
+    {
+      "id": "lxgw-neozhisong",
+      "family": "LXGW Neo ZhiSong",
+      "name_zh": "霞鹜新致宋",
+      "script": "chinese",
+      "category": "text",
+      "style": "Ming / Song (明朝体) text face, single weight (v1.071)",
+      "licence": "IPA-1.0",
+      "licence_name": "IPA Font License 1.0 (OSI-approved)",
+      "licence_verified": true,
+      "licence_file": "collection/chinese/text/lxgw-neozhisong/LICENSE.txt",
+      "source": "https://github.com/lxgw/LxgwNeoZhiSong",
+      "intended_use": "Book body text, literary layouts, classical quotations",
+      "note": "Crisp Ming-style serif derived from IPAmj Mincho — reads like a well-printed Chinese book.",
+      "used_by_hms": "HMS Ming",
+      "files": [
+        {
+          "path": "collection/chinese/text/lxgw-neozhisong/LXGWNeoZhiSong.ttf",
+          "url": "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+          "bytes": 10483620,
+          "format": "TrueType",
+          "glyphs": 28159,
+          "axes": []
+        }
+      ]
+    },
+    {
+      "id": "noto-serif-sc",
+      "family": "Noto Serif SC",
+      "name_zh": "思源宋体",
+      "script": "chinese",
+      "category": "text",
+      "style": "Song serif, variable weight 200–900",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/chinese/text/noto-serif-sc/OFL.txt",
+      "source": "https://github.com/notofonts/noto-cjk",
+      "intended_use": "Headlines through body; the workhorse Chinese serif",
+      "note": "Adobe/Google pan-CJK Song: neutral, complete, and handsome at every weight.",
+      "used_by_hms": "HMS Serif",
+      "files": [
+        {
+          "path": "collection/chinese/text/noto-serif-sc/NotoSerifSC-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifsc/NotoSerifSC%5Bwght%5D.ttf",
+          "bytes": 25125512,
+          "format": "TrueType",
+          "glyphs": 31058,
+          "axes": [
+            "wght 200–900"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noto-sans-sc",
+      "family": "Noto Sans SC",
+      "name_zh": "思源黑体",
+      "script": "chinese",
+      "category": "text",
+      "style": "Hei sans, variable weight 100–900",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/chinese/text/noto-sans-sc/OFL.txt",
+      "source": "https://github.com/notofonts/noto-cjk",
+      "intended_use": "UI text, captions, small print, data labels",
+      "note": "The clear, even Chinese sans — the right choice whenever text gets small.",
+      "used_by_hms": "HMS Sans",
+      "files": [
+        {
+          "path": "collection/chinese/text/noto-sans-sc/NotoSansSC-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf",
+          "bytes": 17772300,
+          "format": "TrueType",
+          "glyphs": 31036,
+          "axes": [
+            "wght 100–900"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fraunces",
+      "family": "Fraunces",
+      "name_zh": null,
+      "script": "latin",
+      "category": "serif",
+      "style": "'Old Style soft' serif, variable (opsz 9–144, wght 100–900, SOFT, WONK) + italic",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/latin/serif/fraunces/OFL.txt",
+      "source": "https://github.com/undercasetype/Fraunces",
+      "intended_use": "Display headlines at large optical size; also good text at opsz 9–14",
+      "note": "Wonky, soft-shouldered Cooper-ish display — characterful, warm, very 2020s editorial.",
+      "used_by_hms": null,
+      "files": [
+        {
+          "path": "collection/latin/serif/fraunces/Fraunces-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/Fraunces%5BSOFT,WONK,opsz,wght%5D.ttf",
+          "bytes": 360440,
+          "format": "TrueType",
+          "glyphs": 698,
+          "axes": [
+            "opsz 9–144",
+            "wght 100–900",
+            "SOFT 0–100",
+            "WONK 0–1"
+          ]
+        },
+        {
+          "path": "collection/latin/serif/fraunces/Fraunces-Italic-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/Fraunces-Italic%5BSOFT,WONK,opsz,wght%5D.ttf",
+          "bytes": 414904,
+          "format": "TrueType",
+          "glyphs": 698,
+          "axes": [
+            "opsz 9–144",
+            "wght 100–900",
+            "SOFT 0–100",
+            "WONK 0–1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb-garamond",
+      "family": "EB Garamond",
+      "name_zh": null,
+      "script": "latin",
+      "category": "serif",
+      "style": "Garamond revival, variable 400–800 + italic",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/latin/serif/eb-garamond/OFL.txt",
+      "source": "https://github.com/octaviopardo/EBGaramond12",
+      "intended_use": "Book text, title pages, classical and literary settings",
+      "note": "Claude Garamont's 16th-century romans, faithfully revived — the timeless book face.",
+      "used_by_hms": null,
+      "files": [
+        {
+          "path": "collection/latin/serif/eb-garamond/EBGaramond-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ebgaramond/EBGaramond%5Bwght%5D.ttf",
+          "bytes": 851176,
+          "format": "TrueType",
+          "glyphs": 3247,
+          "axes": [
+            "wght 400–800"
+          ]
+        },
+        {
+          "path": "collection/latin/serif/eb-garamond/EBGaramond-Italic-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ebgaramond/EBGaramond-Italic%5Bwght%5D.ttf",
+          "bytes": 754468,
+          "format": "TrueType",
+          "glyphs": 3075,
+          "axes": [
+            "wght 400–800"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "newsreader",
+      "family": "Newsreader",
+      "name_zh": null,
+      "script": "latin",
+      "category": "serif",
+      "style": "Transitional news serif, variable (opsz 6–72, wght 200–800) + italic",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/latin/serif/newsreader/OFL.txt",
+      "source": "https://github.com/productiontype/Newsreader",
+      "intended_use": "Magazine and long-form body text, decks, captions",
+      "note": "Production Type's news face — sturdy, compact and highly readable on screen.",
+      "used_by_hms": null,
+      "files": [
+        {
+          "path": "collection/latin/serif/newsreader/Newsreader-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/newsreader/Newsreader%5Bopsz,wght%5D.ttf",
+          "bytes": 451664,
+          "format": "TrueType",
+          "glyphs": 658,
+          "axes": [
+            "wght 200–800",
+            "opsz 6–72"
+          ]
+        },
+        {
+          "path": "collection/latin/serif/newsreader/Newsreader-Italic-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/newsreader/Newsreader-Italic%5Bopsz,wght%5D.ttf",
+          "bytes": 495684,
+          "format": "TrueType",
+          "glyphs": 658,
+          "axes": [
+            "wght 200–800",
+            "opsz 6–72"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "source-serif-4",
+      "family": "Source Serif 4",
+      "name_zh": null,
+      "script": "latin",
+      "category": "serif",
+      "style": "Fournier-style transitional serif, variable (opsz 8–60, wght 200–900) + italic",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/latin/serif/source-serif-4/OFL.txt",
+      "source": "https://github.com/adobe-fonts/source-serif",
+      "intended_use": "Reports, documentation, academic body text",
+      "note": "Adobe's calm, precise serif; pairs naturally with Noto Serif SC (same design lineage).",
+      "used_by_hms": null,
+      "files": [
+        {
+          "path": "collection/latin/serif/source-serif-4/SourceSerif4-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourceserif4/SourceSerif4%5Bopsz,wght%5D.ttf",
+          "bytes": 1209508,
+          "format": "TrueType",
+          "glyphs": 1463,
+          "axes": [
+            "wght 200–900",
+            "opsz 8–60"
+          ]
+        },
+        {
+          "path": "collection/latin/serif/source-serif-4/SourceSerif4-Italic-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourceserif4/SourceSerif4-Italic%5Bopsz,wght%5D.ttf",
+          "bytes": 855432,
+          "format": "TrueType",
+          "glyphs": 1093,
+          "axes": [
+            "wght 200–900",
+            "opsz 8–60"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inter",
+      "family": "Inter",
+      "name_zh": null,
+      "script": "latin",
+      "category": "sans",
+      "style": "Neo-grotesque UI sans, variable (opsz 14–32, wght 100–900) + italic",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/latin/sans/inter/OFL.txt",
+      "source": "https://github.com/rsms/inter",
+      "intended_use": "Interfaces, data, captions, tabular numbers (tnum)",
+      "note": "The modern screen sans: neutral, exhaustive OpenType features, superb tabular figures.",
+      "used_by_hms": "HMS Latin",
+      "files": [
+        {
+          "path": "collection/latin/sans/inter/Inter-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/Inter%5Bopsz,wght%5D.ttf",
+          "bytes": 876576,
+          "format": "TrueType",
+          "glyphs": 2933,
+          "axes": [
+            "opsz 14–32",
+            "wght 100–900"
+          ]
+        },
+        {
+          "path": "collection/latin/sans/inter/Inter-Italic-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/Inter-Italic%5Bopsz,wght%5D.ttf",
+          "bytes": 906596,
+          "format": "TrueType",
+          "glyphs": 2897,
+          "axes": [
+            "opsz 14–32",
+            "wght 100–900"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ibm-plex-sans",
+      "family": "IBM Plex Sans",
+      "name_zh": null,
+      "script": "latin",
+      "category": "sans",
+      "style": "Grotesque with engineered details, variable (wdth 75–100, wght 100–700) + italic",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/latin/sans/ibm-plex-sans/OFL.txt",
+      "source": "https://github.com/IBM/plex",
+      "intended_use": "Corporate/editorial sans, captions, technical writing",
+      "note": "Plex's squared curves and ink-trap-like joins give it a humane, engineered voice.",
+      "used_by_hms": null,
+      "files": [
+        {
+          "path": "collection/latin/sans/ibm-plex-sans/IBMPlexSans-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsans/IBMPlexSans%5Bwdth,wght%5D.ttf",
+          "bytes": 537244,
+          "format": "TrueType",
+          "glyphs": 1025,
+          "axes": [
+            "wght 100–700",
+            "wdth 75–100"
+          ]
+        },
+        {
+          "path": "collection/latin/sans/ibm-plex-sans/IBMPlexSans-Italic-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsans/IBMPlexSans-Italic%5Bwdth,wght%5D.ttf",
+          "bytes": 599624,
+          "format": "TrueType",
+          "glyphs": 1017,
+          "axes": [
+            "wght 100–700",
+            "wdth 75–100"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "instrument-sans",
+      "family": "Instrument Sans",
+      "name_zh": null,
+      "script": "latin",
+      "category": "sans",
+      "style": "Contemporary grotesque, variable (wdth 75–100, wght 400–700) + italic",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/latin/sans/instrument-sans/OFL.txt",
+      "source": "https://github.com/Instrument/instrument-sans",
+      "intended_use": "Brand/editorial sans, kickers, navigation, small caps-like labels",
+      "note": "Crisp and slightly condensed — a sharp, fashionable alternative to Inter.",
+      "used_by_hms": null,
+      "files": [
+        {
+          "path": "collection/latin/sans/instrument-sans/InstrumentSans-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/InstrumentSans%5Bwdth,wght%5D.ttf",
+          "bytes": 194336,
+          "format": "TrueType",
+          "glyphs": 501,
+          "axes": [
+            "wdth 75–100",
+            "wght 400–700"
+          ]
+        },
+        {
+          "path": "collection/latin/sans/instrument-sans/InstrumentSans-Italic-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/InstrumentSans-Italic%5Bwdth,wght%5D.ttf",
+          "bytes": 202128,
+          "format": "TrueType",
+          "glyphs": 501,
+          "axes": [
+            "wdth 75–100",
+            "wght 400–700"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jetbrains-mono",
+      "family": "JetBrains Mono",
+      "name_zh": null,
+      "script": "latin",
+      "category": "mono",
+      "style": "Code monospace, variable 100–800 + italic",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/latin/mono/jetbrains-mono/OFL.txt",
+      "source": "https://github.com/JetBrains/JetBrainsMono",
+      "intended_use": "Code, data tables, technical captions",
+      "note": "Tall x-height and calm forms; the most comfortable coding mono in long sessions.",
+      "used_by_hms": null,
+      "files": [
+        {
+          "path": "collection/latin/mono/jetbrains-mono/JetBrainsMono-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf",
+          "bytes": 187208,
+          "format": "TrueType",
+          "glyphs": 1179,
+          "axes": [
+            "wght 100–800"
+          ]
+        },
+        {
+          "path": "collection/latin/mono/jetbrains-mono/JetBrainsMono-Italic-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/jetbrainsmono/JetBrainsMono-Italic%5Bwght%5D.ttf",
+          "bytes": 191556,
+          "format": "TrueType",
+          "glyphs": 1179,
+          "axes": [
+            "wght 100–800"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ibm-plex-mono",
+      "family": "IBM Plex Mono",
+      "name_zh": null,
+      "script": "latin",
+      "category": "mono",
+      "style": "Typewriter-flavoured monospace; static Regular, Italic, Medium, SemiBold",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/latin/mono/ibm-plex-mono/OFL.txt",
+      "source": "https://github.com/IBM/plex",
+      "intended_use": "Editorial mono: folios, metadata, kickers, footnotes, code",
+      "note": "Mono with personality — slab-ish serifs and a lovely italic; great for print metadata.",
+      "used_by_hms": null,
+      "files": [
+        {
+          "path": "collection/latin/mono/ibm-plex-mono/IBMPlexMono-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/IBMPlexMono-Regular.ttf",
+          "bytes": 135580,
+          "format": "TrueType",
+          "glyphs": 1033,
+          "axes": []
+        },
+        {
+          "path": "collection/latin/mono/ibm-plex-mono/IBMPlexMono-Italic.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/IBMPlexMono-Italic.ttf",
+          "bytes": 143920,
+          "format": "TrueType",
+          "glyphs": 1033,
+          "axes": []
+        },
+        {
+          "path": "collection/latin/mono/ibm-plex-mono/IBMPlexMono-Medium.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/IBMPlexMono-Medium.ttf",
+          "bytes": 136704,
+          "format": "TrueType",
+          "glyphs": 1033,
+          "axes": []
+        },
+        {
+          "path": "collection/latin/mono/ibm-plex-mono/IBMPlexMono-SemiBold.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/IBMPlexMono-SemiBold.ttf",
+          "bytes": 140216,
+          "format": "TrueType",
+          "glyphs": 1033,
+          "axes": []
+        }
+      ]
+    },
+    {
+      "id": "playfair-display",
+      "family": "Playfair Display",
+      "name_zh": null,
+      "script": "latin",
+      "category": "display",
+      "style": "High-contrast Didone-ish display, variable 400–900 + italic",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/latin/display/playfair-display/OFL.txt",
+      "source": "https://github.com/clauseggers/Playfair",
+      "intended_use": "Magazine headlines and covers at large sizes",
+      "note": "Fashion-magazine contrast with hairline serifs; the italic is especially lush.",
+      "used_by_hms": null,
+      "files": [
+        {
+          "path": "collection/latin/display/playfair-display/PlayfairDisplay-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay/PlayfairDisplay%5Bwght%5D.ttf",
+          "bytes": 300724,
+          "format": "TrueType",
+          "glyphs": 1103,
+          "axes": [
+            "wght 400–900"
+          ]
+        },
+        {
+          "path": "collection/latin/display/playfair-display/PlayfairDisplay-Italic-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay/PlayfairDisplay-Italic%5Bwght%5D.ttf",
+          "bytes": 278688,
+          "format": "TrueType",
+          "glyphs": 1101,
+          "axes": [
+            "wght 400–900"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "instrument-serif",
+      "family": "Instrument Serif",
+      "name_zh": null,
+      "script": "latin",
+      "category": "display",
+      "style": "Condensed display serif, Regular + Italic",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/latin/display/instrument-serif/OFL.txt",
+      "source": "https://github.com/Instrument/instrument-serif",
+      "intended_use": "Large headlines, covers, pull quotes",
+      "note": "Tight, refined and quietly luxurious — headline serif that saves horizontal space.",
+      "used_by_hms": null,
+      "files": [
+        {
+          "path": "collection/latin/display/instrument-serif/InstrumentSerif-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentserif/InstrumentSerif-Regular.ttf",
+          "bytes": 70012,
+          "format": "TrueType",
+          "glyphs": 377,
+          "axes": []
+        },
+        {
+          "path": "collection/latin/display/instrument-serif/InstrumentSerif-Italic.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentserif/InstrumentSerif-Italic.ttf",
+          "bytes": 71592,
+          "format": "TrueType",
+          "glyphs": 377,
+          "axes": []
+        }
+      ]
+    },
+    {
+      "id": "dm-serif-display",
+      "family": "DM Serif Display",
+      "name_zh": null,
+      "script": "latin",
+      "category": "display",
+      "style": "Transitional high-contrast display serif, Regular + Italic",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/latin/display/dm-serif-display/OFL.txt",
+      "source": "https://github.com/googlefonts/dm-fonts",
+      "intended_use": "Headlines, drop caps, book-cover titles",
+      "note": "Plump, high-contrast and confident; reads beautifully big and dark.",
+      "used_by_hms": null,
+      "files": [
+        {
+          "path": "collection/latin/display/dm-serif-display/DMSerifDisplay-Regular.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/dmserifdisplay/DMSerifDisplay-Regular.ttf",
+          "bytes": 76580,
+          "format": "TrueType",
+          "glyphs": 355,
+          "axes": []
+        },
+        {
+          "path": "collection/latin/display/dm-serif-display/DMSerifDisplay-Italic.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/dmserifdisplay/DMSerifDisplay-Italic.ttf",
+          "bytes": 71208,
+          "format": "TrueType",
+          "glyphs": 355,
+          "axes": []
+        }
+      ]
+    },
+    {
+      "id": "bricolage-grotesque",
+      "family": "Bricolage Grotesque",
+      "name_zh": null,
+      "script": "latin",
+      "category": "display",
+      "style": "Quirky grotesque, variable (opsz 12–96, wdth 75–100, wght 200–800)",
+      "licence": "OFL-1.1",
+      "licence_name": "SIL Open Font License 1.1",
+      "licence_verified": true,
+      "licence_file": "collection/latin/display/bricolage-grotesque/OFL.txt",
+      "source": "https://github.com/ateliertriay/bricolage",
+      "intended_use": "Expressive sans headlines, posters, kickers",
+      "note": "French-flavoured grotesque with ink traps that grow at display sizes — playful but disciplined.",
+      "used_by_hms": null,
+      "files": [
+        {
+          "path": "collection/latin/display/bricolage-grotesque/BricolageGrotesque-Variable.ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/bricolagegrotesque/BricolageGrotesque%5Bopsz,wdth,wght%5D.ttf",
+          "bytes": 408496,
+          "format": "TrueType",
+          "glyphs": 597,
+          "axes": [
+            "opsz 12–96",
+            "wght 200–800",
+            "wdth 75–100"
+          ]
+        }
+      ]
+    }
+  ]
+}
