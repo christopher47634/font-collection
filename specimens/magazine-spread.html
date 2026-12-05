@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>山河 Shanhe Quarterly — magazine spread specimen</title>
+<style>
+  /* Fonts load from the local collection (open this file from disk, keep the folder layout). */
+  @font-face { font-family: "ZCOOL XiaoWei"; src: url("../collection/chinese/display/zcool-xiaowei/ZCOOLXiaoWei-Regular.ttf") format("truetype"); font-display: swap; }
+  @font-face { font-family: "Zhi Mang Xing"; src: url("../collection/chinese/display/zhi-mang-xing/ZhiMangXing-Regular.ttf") format("truetype"); font-display: swap; }
+  @font-face { font-family: "LXGW WenKai"; src: url("../collection/chinese/text/lxgw-wenkai/LXGWWenKai-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Noto Serif SC"; src: url("../collection/chinese/text/noto-serif-sc/NotoSerifSC-Variable.ttf") format("truetype"); font-weight: 200 900; font-display: swap; }
+  @font-face { font-family: "Noto Sans SC"; src: url("../collection/chinese/text/noto-sans-sc/NotoSansSC-Variable.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+  @font-face { font-family: "Fraunces"; src: url("../collection/latin/serif/fraunces/Fraunces-Variable.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+  @font-face { font-family: "Fraunces"; src: url("../collection/latin/serif/fraunces/Fraunces-Italic-Variable.ttf") format("truetype"); font-weight: 100 900; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Newsreader"; src: url("../collection/latin/serif/newsreader/Newsreader-Variable.ttf") format("truetype"); font-weight: 200 800; font-display: swap; }
+  @font-face { font-family: "Newsreader"; src: url("../collection/latin/serif/newsreader/Newsreader-Italic-Variable.ttf") format("truetype"); font-weight: 200 800; font-style: italic; font-display: swap; }
+  @font-face { font-family: "Playfair Display"; src: url("../collection/latin/display/playfair-display/PlayfairDisplay-Variable.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+  @font-face { font-family: "Instrument Sans"; src: url("../collection/latin/sans/instrument-sans/InstrumentSans-Variable.ttf") format("truetype"); font-weight: 400 700; font-stretch: 75% 100%; font-display: swap; }
+  @font-face { font-family: "Inter"; src: url("../collection/latin/sans/inter/Inter-Variable.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+  @font-face { font-family: "IBM Plex Mono"; src: url("../collection/latin/mono/ibm-plex-mono/IBMPlexMono-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "IBM Plex Mono"; src: url("../collection/latin/mono/ibm-plex-mono/IBMPlexMono-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+
+  :root {
+    --paper: #f3eee4; --paper-2: #ebe4d6; --ink: #1c1915; --ink-2: #4a443b; --faint: #8a8172; --rule: #cfc5b3; --red: #a8351f;
+    --kicker: "Instrument Sans", "Noto Sans SC", sans-serif;
+    --mono: "IBM Plex Mono", "Noto Sans SC", monospace;
+  }
+  * { box-sizing: border-box; }
+  html { background: #2b2925; }
+  body { margin: 0; padding: 48px 24px 64px; color: var(--ink); font-family: "Newsreader", "Noto Serif SC", serif; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  .note { max-width: 1400px; margin: 0 auto 20px; font: 500 12px/1.5 var(--mono); color: #b9b0a0; letter-spacing: .02em; }
+  .note a { color: inherit; }
+
+  .spread { display: grid; grid-template-columns: 1fr 1fr; max-width: 1400px; margin: 0 auto; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+  .page { position: relative; aspect-ratio: 210 / 280; background: var(--paper); padding: 6.5% 7% 9%; overflow: hidden; }
+  .page--l { background: linear-gradient(to left, rgba(0,0,0,.10), rgba(0,0,0,0) 5%), var(--paper); display: flex; flex-direction: column; }
+  .page--r { background: linear-gradient(to right, rgba(0,0,0,.12), rgba(0,0,0,0) 5%), var(--paper); }
+  .folio { position: absolute; bottom: 4.2%; font: 400 10.5px/1 var(--mono); letter-spacing: .08em; color: var(--faint); }
+  .page--l .folio { left: 7%; } .page--r .folio { right: 7%; }
+
+  /* left page */
+  .kicker { font: 600 11px/1 var(--kicker); font-stretch: 85%; letter-spacing: .28em; text-transform: uppercase; color: var(--red); display: flex; gap: 14px; align-items: center; }
+  .kicker::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+  .masthead { display: flex; justify-content: space-between; font: 500 10.5px/1 var(--mono); letter-spacing: .1em; color: var(--faint); margin-bottom: 9%; }
+  .vert { position: absolute; right: 7%; top: 15%; writing-mode: vertical-rl; font-family: "Zhi Mang Xing", serif; font-size: clamp(36px, 4.6vw, 70px); line-height: 1.25; color: var(--ink); letter-spacing: .04em; }
+  .vert small { display: block; font: 400 12px/1 "LXGW WenKai", serif; letter-spacing: .3em; color: var(--faint); margin-top: 1.2em; }
+  .hed-zh { font-family: "ZCOOL XiaoWei", serif; font-size: clamp(56px, 6.8vw, 104px); line-height: 1; margin: 6% 0 0; letter-spacing: .04em; font-weight: 400; }
+  .hed-en { font-family: "Fraunces", serif; font-style: italic; font-weight: 300; font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1; font-size: clamp(28px, 3vw, 46px); line-height: 1.02; margin: 4% 0 0; max-width: 72%; letter-spacing: -.01em; }
+  .deck { max-width: 76%; margin: 4% 0 0; font-size: clamp(13.5px, 1.1vw, 16px); line-height: 1.5; color: var(--ink-2); font-variation-settings: "opsz" 24; }
+  .deck-zh { max-width: 76%; margin: 2% 0 0; font: 400 clamp(12.5px, .98vw, 14.5px)/1.85 "LXGW WenKai", serif; color: var(--ink-2); }
+  .byline { margin: 4% 0 0; font: 500 11px/1.6 var(--kicker); letter-spacing: .14em; text-transform: uppercase; color: var(--ink); }
+  .byline span { color: var(--faint); }
+  .fig { margin-top: auto; border-top: 1px solid var(--ink); display: grid; grid-template-columns: repeat(3, 1fr); }
+  .fig div { padding: 12px 14px 0 0; }
+  .fig b { display: block; font: 300 clamp(26px, 2.8vw, 40px)/1 "Inter", sans-serif; font-feature-settings: "tnum", "ss01", "cv11"; letter-spacing: -.02em; }
+  .fig span { display: block; margin-top: 8px; font: 400 11.5px/1.5 "Noto Sans SC", sans-serif; color: var(--ink-2); }
+  .fig span i { font: normal 400 10.5px/1.4 var(--mono); color: var(--faint); display: block; }
+
+  /* right page */
+  .cols { columns: 2; column-gap: 7%; font-size: clamp(12.5px, 1.02vw, 14.5px); line-height: 1.55; hyphens: auto; text-align: justify; font-variation-settings: "opsz" 12; }
+  .cols p { margin: 0 0 .9em; }
+  .cols p.zh { font-family: "Noto Serif SC", serif; font-weight: 400; line-height: 1.9; text-align: justify; letter-spacing: .02em; }
+  .drop::first-letter { float: left; font-family: "Playfair Display", serif; font-weight: 700; font-size: 4.3em; line-height: .82; padding: .06em .08em 0 0; color: var(--red); }
+  .pull { break-inside: avoid; margin: 1.1em 0 1.3em; padding: 1em 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); }
+  .pull q { quotes: none; display: block; font: 400 1.6em/1.55 "LXGW WenKai", serif; color: var(--ink); }
+  .pull cite { display: block; margin-top: .7em; font: italic 400 .95em/1.4 "Newsreader", serif; color: var(--ink-2); }
+  .sub { break-after: avoid; margin: 1.3em 0 .5em; font: 700 1.05em/1.3 "Noto Serif SC", serif; }
+  .sub em { font: italic 500 1em "Fraunces", serif; font-variation-settings: "opsz" 24; color: var(--red); margin-right: .4em; }
+  .caption { margin-top: 3%; padding-top: 10px; border-top: 1px solid var(--rule); display: grid; grid-template-columns: auto 1fr; gap: 14px; font: 400 11.5px/1.6 "Noto Sans SC", sans-serif; color: var(--ink-2); }
+  .caption b { font: 500 10.5px/1.6 var(--mono); color: var(--red); letter-spacing: .06em; }
+  .endmark { color: var(--red); font-size: .8em; }
+
+  @media (max-width: 900px) { .spread { grid-template-columns: 1fr; } .page { aspect-ratio: auto; min-height: 120vw; } .cols { columns: 1; } }
+</style>
+</head>
+<body>
+<p class="note">Specimen 1 / 3 · Magazine spread · ZCOOL XiaoWei + Fraunces heads · Zhi Mang Xing vertical quote · Noto Serif SC + Newsreader body · LXGW WenKai pull quote · Playfair drop cap · Instrument Sans kickers · Inter tabular figures · IBM Plex Mono folios — <a href="index.html">all specimens</a></p>
+
+<main class="spread">
+  <section class="page page--l">
+    <div class="masthead"><span>山河 SHANHE QUARTERLY</span><span>NO. 07 · WINTER 2026</span></div>
+    <div class="kicker">Feature · 专题</div>
+
+    <div class="vert">大江东去<br>浪淘尽<small>苏轼 · 念奴娇</small></div>
+
+    <h1 class="hed-zh">长江<br>万里</h1>
+    <h2 class="hed-en">A river that remembers everything</h2>
+    <p class="deck">From the gorges of Sichuan to the tidal flats of Shanghai, the Yangtze has carried poets, armies and freight. We followed it downstream with a notebook and a thousand-year-old poem.</p>
+    <p class="deck-zh">从川江峡谷到吴淞口的滩涂，长江载过诗人、战船与货轮。我们带着一本笔记、一首九百多年前的词，顺流而下。</p>
+    <p class="byline">Text <span>by</span> Lin Qiao · 林乔 &nbsp;/&nbsp; Notes <span>by</span> the editors</p>
+
+    <div class="fig">
+      <div><b>6,300</b><span>公里干流全长<i>main-stem length, km (approx.)</i></span></div>
+      <div><b>1.8M</b><span>平方公里流域面积<i>basin area, km² (approx.)</i></span></div>
+      <div><b>1082</b><span>苏轼游赤壁之年<i>year of Su Shi’s Red Cliff visit</i></span></div>
+    </div>
+    <div class="folio">046 — 山河 SHANHE</div>
+  </section>
+
+  <section class="page page--r">
+    <div class="masthead"><span>LONG READ · 长读</span><span>RIVERS / 江河</span></div>
+    <div class="cols">
+      <p class="drop">Rivers are the oldest editors. They choose what to keep and what to carry away, and the Yangtze has had longer than most to decide. Standing on the sandstone at Red Cliff, it is hard not to hear the line every Chinese schoolchild learns: the great river flows east, and its waves wash away the heroes of a thousand ages.</p>
+      <p class="zh">壬戌之秋，七月既望，苏子与客泛舟游于赤壁之下。清风徐来，水波不兴。举酒属客，诵明月之诗，歌窈窕之章。少焉，月出于东山之上，徘徊于斗牛之间。白露横江，水光接天。</p>
+      <p>Su Shi wrote those words in exile, in 1082, a man demoted to a minor post in Huangzhou with time on his hands and a boat at his disposal. What survives is not the battle the cliff was named for, but the evening he spent drifting beneath it.</p>
+      <div class="pull"><q>“惟江上之清风，与山间之明月，耳得之而为声，目遇之而成色。”</q><cite>Only the breeze on the river and the moon among the hills — the ear takes one for music, the eye takes the other for colour.</cite></div>
+      <h3 class="sub"><em>ii.</em>下游 · Downstream</h3>
+      <p>Below Wuhan the river widens into something closer to weather than water. Container ships move through the haze in single file; fishermen work the margins in boats no longer than the ships’ anchors. The banks flatten, and the towns start to look alike.</p>
+      <p class="zh">过了武汉，江面一下子宽了，像一场天气而不是一条河。货轮在雾里排成一列慢慢走，渔船贴着岸边撒网。两岸越来越平，城镇也越来越像。</p>
+      <p>Yet every few kilometres there is a name that a poet once used — a pavilion, a ferry, a pagoda on a hill — and the river, briefly, becomes literature again. <span class="endmark">■</span></p>
+    </div>
+    <div class="caption"><b>FIG. 2</b><span>黄州赤壁（东坡赤壁），湖北黄冈。苏轼在此写下前后《赤壁赋》与《念奴娇·赤壁怀古》。<br>Dongpo Red Cliff, Huanggang, Hubei — where Su Shi wrote both Red Cliff rhapsodies.</span></div>
+    <div class="folio">山河 SHANHE — 047</div>
+  </section>
+</main>
+</body>
+</html>

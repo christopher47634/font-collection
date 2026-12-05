@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>史记 Records of the Grand Historian — book cover, title page &amp; chapter opening specimen</title>
+<style>
+  @font-face { font-family: "Ma Shan Zheng"; src: url("../collection/chinese/display/ma-shan-zheng/MaShanZheng-Regular.ttf") format("truetype"); font-display: swap; }
+  @font-face { font-family: "Zhi Mang Xing"; src: url("../collection/chinese/display/zhi-mang-xing/ZhiMangXing-Regular.ttf") format("truetype"); font-display: swap; }
+  @font-face { font-family: "Liu Jian Mao Cao"; src: url("../collection/chinese/display/liu-jian-mao-cao/LiuJianMaoCao-Regular.ttf") format("truetype"); font-display: swap; }
+  @font-face { font-family: "LXGW Neo ZhiSong"; src: url("../collection/chinese/text/lxgw-neozhisong/LXGWNeoZhiSong.ttf") format("truetype"); font-display: swap; }
+  @font-face { font-family: "LXGW WenKai"; src: url("../collection/chinese/text/lxgw-wenkai/LXGWWenKai-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "LXGW WenKai"; src: url("../collection/chinese/text/lxgw-wenkai/LXGWWenKai-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+  @font-face { font-family: "EB Garamond"; src: url("../collection/latin/serif/eb-garamond/EBGaramond-Variable.ttf") format("truetype"); font-weight: 400 800; font-display: swap; }
+  @font-face { font-family: "EB Garamond"; src: url("../collection/latin/serif/eb-garamond/EBGaramond-Italic-Variable.ttf") format("truetype"); font-weight: 400 800; font-style: italic; font-display: swap; }
+  @font-face { font-family: "DM Serif Display"; src: url("../collection/latin/display/dm-serif-display/DMSerifDisplay-Italic.ttf") format("truetype"); font-style: italic; font-display: swap; }
+  @font-face { font-family: "IBM Plex Mono"; src: url("../collection/latin/mono/ibm-plex-mono/IBMPlexMono-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+
+  :root { --bg: #d9d3c7; --paper: #f6f1e7; --ink: #1a1a17; --ink-2: #4b463e; --faint: #8f8676; --red: #b3321f; --cloth: #1f2a26; --gold: #c9a86a; }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body { margin: 0; padding: 48px 28px 72px; color: var(--ink); font-family: "EB Garamond", "LXGW Neo ZhiSong", serif; -webkit-font-smoothing: antialiased; }
+  .note { max-width: 1320px; margin: 0 auto 24px; font: 400 12px/1.5 "IBM Plex Mono", monospace; color: #6c6559; }
+  .note a { color: inherit; }
+  .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; max-width: 1320px; margin: 0 auto; align-items: start; }
+  .sheet { position: relative; aspect-ratio: 148 / 210; overflow: hidden; box-shadow: 0 1px 0 rgba(0,0,0,.08), 0 22px 50px rgba(40,30,10,.22); }
+  .label { margin-top: 14px; font: 400 11px/1.4 "IBM Plex Mono", monospace; color: #6c6559; letter-spacing: .04em; }
+
+  /* ── cover: cloth, gold rule, brush title ── */
+  .cover { background: radial-gradient(120% 80% at 30% 20%, #2a3732 0%, var(--cloth) 60%, #161e1b 100%); color: #efe6d2; }
+  .cover::before { content: ""; position: absolute; inset: 5.5%; border: 1px solid color-mix(in srgb, var(--gold) 55%, transparent); pointer-events: none; }
+  .cover__title { position: absolute; right: 14%; top: 10%; writing-mode: vertical-rl; font-family: "Ma Shan Zheng", serif; font-size: clamp(84px, 10vw, 150px); line-height: 1; letter-spacing: .06em; color: #f3ead6; text-shadow: 0 1px 0 rgba(0,0,0,.3); }
+  /* seal reads in vertical columns, right to left: 太史 / 公印 */
+  .cover__seal { position: absolute; right: 15%; top: 66%; width: 15%; aspect-ratio: 1; background: var(--red); border-radius: 3px; display: grid; place-items: center; font-family: "Ma Shan Zheng", serif; font-size: clamp(12px, 1.3vw, 19px); line-height: 1.02; color: #f6e9d8; box-shadow: inset 0 0 0 2px rgba(246,233,216,.85), inset 0 0 0 4px var(--red); }
+  .cover__seal span { writing-mode: vertical-rl; height: 2.1em; letter-spacing: .02em; }
+  .cover__en { position: absolute; left: 12%; bottom: 13%; max-width: 52%; }
+  .cover__en h2 { margin: 0; font: italic 400 clamp(22px, 2.3vw, 32px)/1.08 "DM Serif Display", serif; color: #f3ead6; }
+  .cover__en p { margin: 14px 0 0; font: 500 clamp(10px, .85vw, 12px)/1.6 "EB Garamond", serif; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
+  .cover__author { position: absolute; left: 12%; top: 11%; writing-mode: vertical-rl; font: 500 clamp(13px, 1.1vw, 16px)/1 "LXGW WenKai", serif; letter-spacing: .5em; color: color-mix(in srgb, #efe6d2 80%, transparent); }
+  .cover__grass { position: absolute; left: 14%; top: 18%; font-family: "Liu Jian Mao Cao", serif; font-size: clamp(130px, 15vw, 220px); line-height: 1; color: color-mix(in srgb, var(--gold) 13%, transparent); transform: rotate(-8deg); pointer-events: none; }
+
+  /* ── title page ── */
+  .title { background: var(--paper); padding: 13% 12%; display: flex; flex-direction: column; text-align: center; }
+  .title__series { font: 500 10.5px/1 "EB Garamond", serif; letter-spacing: .38em; text-transform: uppercase; color: var(--faint); }
+  .title__zh { margin: 13% 0 0; font: 400 clamp(40px, 4.4vw, 62px)/1 "LXGW Neo ZhiSong", serif; letter-spacing: .5em; text-indent: .5em; }
+  .title__en { margin: 7% 0 0; font: 400 clamp(17px, 1.6vw, 22px)/1.25 "EB Garamond", serif; font-variant: small-caps; letter-spacing: .08em; }
+  .title__by { margin: 3% 0 0; font: italic 400 clamp(13px, 1.1vw, 15px)/1.5 "EB Garamond", serif; color: var(--ink-2); }
+  .title__rule { width: 28px; height: 1px; background: var(--red); margin: 8% auto 7%; }
+  .title__epi { font: 400 clamp(20px, 2vw, 28px)/1.5 "Zhi Mang Xing", serif; color: var(--ink); }
+  .title__epi-en { margin-top: 4%; font: italic 400 clamp(11.5px, .95vw, 13.5px)/1.55 "EB Garamond", serif; color: var(--ink-2); padding: 0 6%; }
+  .title__imprint { margin-top: auto; padding-top: 6%; font: 400 10px/1.7 "IBM Plex Mono", monospace; letter-spacing: .06em; color: var(--faint); }
+  .title__imprint b { display: block; font: 600 12px/1.5 "EB Garamond", serif; letter-spacing: .3em; color: var(--ink); text-transform: uppercase; margin-bottom: 4px; }
+
+  /* ── chapter opening ── */
+  .chapter { background: var(--paper); padding: 11% 11% 12%; }
+  .chapter__no { display: flex; justify-content: space-between; align-items: baseline; font: 400 10px/1 "IBM Plex Mono", monospace; letter-spacing: .12em; color: var(--faint); border-bottom: 1px solid #d8cfbf; padding-bottom: 10px; }
+  .chapter__head { display: grid; grid-template-columns: auto 1fr; gap: 8%; margin: 9% 0 7%; align-items: start; }
+  .chapter__head h3 { margin: 0; writing-mode: vertical-rl; font: 400 clamp(28px, 2.8vw, 40px)/1.1 "Ma Shan Zheng", serif; letter-spacing: .1em; }
+  .chapter__head h4 { margin: 0; font: italic 400 clamp(19px, 1.8vw, 25px)/1.15 "EB Garamond", serif; text-wrap: balance; }
+  .chapter__head p { margin: 10px 0 0; font: 400 clamp(11px, .9vw, 12.5px)/1.6 "EB Garamond", serif; color: var(--ink-2); }
+  .chapter__body { font: 400 clamp(12px, .98vw, 14px)/1.85 "LXGW WenKai", serif; text-align: justify; letter-spacing: .03em; }
+  .chapter__body p { margin: 0; text-indent: 2em; }
+  .chapter__body p:first-child { text-indent: 0; }
+  .chapter__body p:first-child::first-letter { font: 500 2.2em/1 "LXGW WenKai", serif; color: var(--red); margin-right: .1em; }
+  .chapter__body .tr { margin-top: 1.2em; text-indent: 0; font: 400 .95em/1.6 "EB Garamond", serif; color: var(--ink-2); letter-spacing: 0; }
+  .chapter__folio { position: absolute; left: 0; right: 0; bottom: 5%; text-align: center; font: 400 11px/1 "EB Garamond", serif; color: var(--faint); letter-spacing: .1em; }
+
+  @media (max-width: 980px) { .row { grid-template-columns: 1fr; max-width: 520px; } }
+</style>
+</head>
+<body>
+<p class="note">Specimen 2 / 3 · Book cover, title page, chapter opening · Ma Shan Zheng + DM Serif Display cover · Liu Jian Mao Cao ornament · LXGW Neo ZhiSong + EB Garamond title page · Zhi Mang Xing epigraph · LXGW WenKai body · IBM Plex Mono imprint — <a href="index.html">all specimens</a></p>
+
+<div class="row">
+  <figure style="margin:0">
+    <div class="sheet cover">
+      <div class="cover__author">西汉 · 司马迁 著</div>
+      <div class="cover__grass" aria-hidden="true">史</div>
+      <div class="cover__title">史记</div>
+      <div class="cover__seal" aria-label="太史公印"><span>太史公印</span></div>
+      <div class="cover__en"><h2>Records of the Grand Historian</h2><p>Sima Qian · Selected Chapters</p></div>
+    </div>
+    <figcaption class="label">COVER — cloth, gold rule, vertical brush title</figcaption>
+  </figure>
+
+  <figure style="margin:0">
+    <div class="sheet title">
+      <div class="title__series">Classics of the Han · Vol. I</div>
+      <h1 class="title__zh">史记</h1>
+      <div class="title__en">Records of the Grand Historian</div>
+      <div class="title__by">by Sima Qian, c. 145 – c. 86 BCE</div>
+      <div class="title__rule"></div>
+      <div class="title__epi">究天人之际，通古今之变，<br>成一家之言。</div>
+      <div class="title__epi-en">“To probe the line between heaven and humankind, to follow the changes of past and present, and to make a school of my own.” — Letter to Ren An</div>
+      <div class="title__imprint"><b>Shanhe Press</b>山河书局 · MMXXVI</div>
+    </div>
+    <figcaption class="label">TITLE PAGE — Song text face with Garamond small caps</figcaption>
+  </figure>
+
+  <figure style="margin:0">
+    <div class="sheet chapter">
+      <div class="chapter__no"><span>卷七</span><span>CHAPTER VII</span></div>
+      <div class="chapter__head">
+        <h3>项羽本纪</h3>
+        <div><h4>The Basic Annals of Xiang Yu</h4><p>The rise and fall of the Hegemon-King of Western Chu, whose rivalry with Liu Bang decided the founding of Han.</p></div>
+      </div>
+      <div class="chapter__body">
+        <p>项籍者，下相人也，字羽。初起时，年二十四。其季父项梁，梁父即楚将项燕，为秦将王翦所戮者也。</p>
+        <p>项籍少时，学书不成，去学剑，又不成。项梁怒之。籍曰：“书足以记名姓而已。剑一人敌，不足学，学万人敌。”</p>
+        <p class="tr">Xiang Ji, styled Yu, was a man of Xiaxiang. When he first rose in arms he was twenty-four …</p>
+      </div>
+      <div class="chapter__folio">— 七 —</div>
+    </div>
+    <figcaption class="label">CHAPTER OPENING — brush title, Kai body, Garamond translation</figcaption>
+  </figure>
+</div>
+</body>
+</html>
