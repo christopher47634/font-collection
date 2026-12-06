@@ -1,6 +1,6 @@
 # Summary — open-source font collection (2026-12-05)
 
-Everything is on disk in `~/workspace/fonts`. Nothing has been pushed: no GitHub repo, no Notion page, and the HMS repo is untouched (read only).
+Everything is on disk in `~/workspace/fonts`. Published 2026-12-05: GitHub repo https://github.com/christopher47634/font-collection (main) and the Notion catalogue page “字体合集 Font Collection”. Verified complete 2026-12-06: all 37 files byte-identical to the remote, all 22 licences in place (see REMOTE-AUDIT-2026-12-06.md). The HMS repo is untouched (read only).
 
 ## What was collected
 
@@ -57,12 +57,13 @@ The Chinese display faces are each about 4–8 MB, but the CJK text faces are bi
 
 The Chinese texts are classical public-domain works (苏轼《赤壁赋》《念奴娇》, 司马迁《史记》《报任安书》, 张若虚《春江花月夜》). The English copy and translations were written for the specimens.
 
-## Ready to publish
+## Published
 
-- **GitHub repo folder:** the whole `~/workspace/fonts` directory (`README.md`, `fonts.json`, `collection/` with licences, `specimens/`, `hms-font-reverse-index.md`, `tools/`, `.gitignore`). `.gitignore` excludes `tools/shots/` (local screenshots).
+- **GitHub:** https://github.com/christopher47634/font-collection (main). All 22 families / 37 files uploaded 2026-12-05; audit 2026-12-06 confirmed every .ttf byte-identical and every licence in place (REMOTE-AUDIT-2026-12-06.md).
+- **Notion:** catalogue page “字体合集 Font Collection” — 22 families in tables per category, linking to the repo.
+- **Repo folder:** the whole `~/workspace/fonts` directory (`README.md`, `fonts.json`, `collection/` with licences, `specimens/`, `hms-font-reverse-index.md`, `tools/`, `.gitignore`). `.gitignore` excludes `tools/shots/` (local screenshots) and the internal-only files (`download-log.json`, `notion-create-args.json`, `tools/build_notion_page.py`).
   - At 140 MB this is within GitHub's limits, since the largest file is 25 MB, which is under the 50 MB warning and 100 MB block limits. Consider Git LFS for `*.ttf`, or publish the CJK text faces as release assets.
   - To rebuild: `python3 -I tools/download.py && python3 -I tools/build_catalog.py && python3 -I tools/build_index_specimen.py`.
-- **Notion-ready catalog:** `README.md` is plain GFM tables, one per category, and pastes or imports directly. `fonts.json` holds the same data for a Notion database import (fields: family, name_zh, script, category, style, licence, licence_verified, source, intended_use, note, used_by_hms, files[]).
-- **Before publishing:** decide whether to keep the IPA-licensed Neo ZhiSong. If you mirror the repo, keep each font's licence file next to it, as OFL and IPA require.
+- **Still open:** whether to keep the IPA-licensed Neo ZhiSong. If you mirror the repo, keep each font's licence file next to it, as OFL and IPA require.
 
 No usage-limit errors were hit.
